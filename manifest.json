@@ -1,0 +1,18 @@
+{
+  "name": "k12-interactive-learning-builder",
+  "version": "1.3.0",
+  "entry": "SKILL.md",
+  "language": "zh-TW",
+  "description": "國中小數位互動教材自動化開發 Skill",
+  "includes": [
+    "Git 初始化",
+    "需求訪談",
+    "多頁式頁籤教材（每單元獨立 HTML）",
+    "圖文逐階段同步且教學寫實的 SVG/CSS/JavaScript 動畫",
+    "生活應用每則專屬會動 SVG（applyAnim.js）",
+    "108 課綱素養導向評量",
+    "GitHub Pages 部署",
+    "中英雙語 Facebook 介紹文＋一鍵複製頁（share/facebook-post.html）",
+    "收工同步流程"
+  ]
+}

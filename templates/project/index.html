@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="國中小數位互動教材" />
+  <title>數位互動教材</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="site-title">數位互動教材</h1>
+    <p id="site-subtitle">從觀察、互動到挑戰，完成自己的學習任務。</p>
+  </header>
+
+  <nav class="tabs" aria-label="教材頁籤">
+    <button class="tab is-active" data-tab="mission">學習任務</button>
+    <button class="tab" data-tab="principle">原理探索</button>
+    <button class="tab" data-tab="interaction">互動實驗</button>
+    <button class="tab" data-tab="animation">動畫模擬</button>
+    <button class="tab" data-tab="application">生活應用</button>
+    <button class="tab" data-tab="challenge">闖關大挑戰</button>
+    <button class="tab" data-tab="resources">自主學習</button>
+  </nav>
+
+  <main id="app" class="content-card" tabindex="-1"></main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

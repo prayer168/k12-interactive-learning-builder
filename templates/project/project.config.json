@@ -1,0 +1,29 @@
+{
+  "title": "",
+  "englishTitle": "",
+  "repository": "",
+  "level": "國小",
+  "grade": "五年級",
+  "subject": "自然科學",
+  "language": "zh-TW",
+  "durationMinutes": 40,
+  "mode": "guided",
+  "style": "清爽、自然、教學寫實",
+  "tabs": [
+    "學習任務",
+    "原理探索",
+    "互動實驗",
+    "動畫模擬",
+    "生活應用",
+    "闖關大挑戰",
+    "自主學習"
+  ],
+  "applications": 6,
+  "quizCount": 10,
+  "resourceCount": 8,
+  "audio": false,
+  "progressTracking": true,
+  "teacherGuide": true,
+  "deployment": "github-pages",
+  "version": "0.1.0"
+}

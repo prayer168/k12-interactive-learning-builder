@@ -1,0 +1,10 @@
+[
+  {
+    "title": "參考資源名稱",
+    "url": "https://example.org",
+    "type": "知識網站",
+    "grade": "國小高年級",
+    "description": "請說明學生可從中學到什麼。",
+    "checkedAt": "YYYY-MM-DD"
+  }
+]

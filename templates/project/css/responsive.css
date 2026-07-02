@@ -1,0 +1,19 @@
+@media (max-width: 720px) {
+  .site-header h1 { font-size: 1.8rem; }
+  .content-card {
+    margin: .75rem;
+    padding: 1.25rem;
+    border-radius: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

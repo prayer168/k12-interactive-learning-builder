@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "type": "single-choice",
+    "question": "請根據教材內容建立題目。",
+    "options": [
+      "選項 A",
+      "選項 B",
+      "選項 C",
+      "選項 D"
+    ],
+    "answer": 0,
+    "explanation": "請補充答案說明。",
+    "sourceTab": "原理探索"
+  }
+]

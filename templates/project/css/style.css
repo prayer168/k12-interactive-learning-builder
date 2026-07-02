@@ -1,0 +1,57 @@
+:root {
+  font-family: "Noto Sans TC", system-ui, sans-serif;
+  line-height: 1.7;
+  color: #1f2937;
+  background: #f7faf9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.site-header {
+  padding: 2rem 1rem 1rem;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  gap: .5rem;
+  overflow-x: auto;
+  padding: .75rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.tab {
+  border: 0;
+  border-radius: 999px;
+  padding: .75rem 1rem;
+  background: #e5e7eb;
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 1rem;
+}
+
+.tab.is-active {
+  background: #14532d;
+  color: white;
+}
+
+.content-card {
+  max-width: 1000px;
+  margin: 1rem auto 3rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
