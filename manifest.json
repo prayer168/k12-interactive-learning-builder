@@ -1,6 +1,6 @@
 {
   "name": "k12-interactive-learning-builder",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "entry": "SKILL.md",
   "language": "zh-TW",
   "description": "國中小數位互動教材自動化開發 Skill",
@@ -13,6 +13,7 @@
     "108 課綱素養導向評量",
     "GitHub Pages 部署",
     "中英雙語 Facebook 介紹文＋一鍵複製頁（share/facebook-post.html）",
+    "OG 社群分享縮圖與 meta 標籤（assets/images/og-cover.png，templates/make-og-cover.py）",
     "收工同步流程"
   ]
 }

@@ -554,6 +554,7 @@ project-name/
 - 支援降低動畫偏好
 - 不含敏感金鑰
 - `config.js` 或環境變數未被誤提交
+- `assets/images/og-cover.png`（1200×630 PNG）存在，且所有頁面含 og / twitter meta 標籤、`og:image` 為絕對網址
 
 結果寫入：
 
@@ -658,7 +659,48 @@ gh repo create REPO_NAME --public --source=. --remote=origin --push
 
 ---
 
-## 十七、Facebook 介紹文（中英雙語＋一鍵複製）
+## 十七、社群分享縮圖與 Open Graph（必做）
+
+每份教材部署前，必須讓連結分享到 Facebook、LINE、X 時顯示**網站縮圖卡片**，而不是灰色純文字連結。
+
+### 1. 產生分享縮圖 `assets/images/og-cover.png`
+
+- 尺寸固定 **1200×630**，格式 PNG 或 JPG（**不可用 SVG**，Facebook 不支援），檔案以 300KB 以內為佳。
+- 使用 `templates/make-og-cover.py`（Python + Pillow，Windows 用微軟正黑體 `msjhbd.ttc`）修改頂部 CONFIG 後執行即可產圖。
+- 構圖規格（與教材主色一致的漸層底）：
+  - 左上：品牌 chip（例：`Taiwan Junior High Science · 探究與實作互動教材`）
+  - 中文大標（教材名稱）＋副標＋一行英文標語
+  - 底部：3～4 個彩色特色 chips（互動實驗、動畫模擬、闖關挑戰…）
+  - 右側：與教材主題相關的簡潔插圖（用 Pillow 幾何繪製，需可辨識）
+- 產圖後必須以 Read 檢視圖片確認排版沒有跑版、文字沒有溢出。
+
+### 2. 每個 HTML 頁面加入 meta 標籤
+
+在**所有頁面**（含 `share/facebook-post.html`）的 `</head>` 前加入，`og:image` 一律用 GitHub Pages **絕對網址**：
+
+```html
+<meta property="og:type" content="website">
+<meta property="og:title" content="（該頁 title）">
+<meta property="og:description" content="（該頁 description）">
+<meta property="og:url" content="https://<user>.github.io/<repo>/<page>">
+<meta property="og:image" content="https://<user>.github.io/<repo>/assets/images/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="（教材全名）">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="（同 og:image）">
+```
+
+### 3. 部署後驗證與提醒
+
+- `curl` 確認縮圖網址回傳 200，首頁原始碼含 `og:image`。
+- 提醒使用者：Facebook 會快取舊預覽，若網址先前分享過，請至分享偵錯工具
+  `https://developers.facebook.com/tools/debug/` 貼上網址按「再次抓取」。
+
+---
+
+## 十八、Facebook 介紹文（中英雙語＋一鍵複製）
 
 完成教材後，建立**中文與英文兩篇**可直接發布的 Facebook 貼文（一起產出，不可只給中文），每篇均包含：
 
@@ -697,7 +739,7 @@ gh repo create REPO_NAME --public --source=. --remote=origin --push
 
 ---
 
-## 十八、「收工」指令
+## 十九、「收工」指令
 
 當使用者說「收工」時：
 
@@ -738,7 +780,7 @@ git reset --hard
 
 ---
 
-## 十九、其他指令
+## 二十、其他指令
 
 ### 繼續教材
 
@@ -770,7 +812,7 @@ git reset --hard
 
 ---
 
-## 二十、執行原則
+## 二十一、執行原則
 
 1. 優先使用合理預設值。
 2. 已知資訊不得重複詢問。
